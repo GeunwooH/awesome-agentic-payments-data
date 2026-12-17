@@ -1,0 +1,14 @@
+name: CipherHouse x402 Payer Classifier
+description: Free dashboard and seller lookup that sorts the wallets paying x402 sellers on Base into human-like, agent-like, script-like and operator-test groups, from public USDC settlements and funding traces, to estimate how much paid traffic comes from outside buyers. MIT-licensed code.
+source_url: https://x402.ratingplay.cc/
+category: Monitoring
+tags:
+  - x402
+  - Base
+  - Analytics
+  - Open Source
+  - Free
+featured: false
+brand: CipherHouse
+markdown: "## Overview\n\nCipherHouse x402 Payer Classifier is a free web dashboard that looks at the wallets paying x402 sellers on Base and sorts them into human-like, agent-like, script-like and operator-test groups, from public USDC settlements and one-hop funding traces. Sellers and builders use it to estimate how much of their paid traffic comes from outside buyers. The figures come from a sample of blocks, and the labels are behaviour estimates, not identities.\n\n## Features\n\n- Overview of Base x402 payer traffic, top sellers and a weekly view\n- Seller lookup by receiving address\n- Operator-test detection for payers funded by the seller's own wallets\n- Monthly share trend with confidence intervals\n- Public JSON data files and a metrics API\n\n## Pricing\n\nFree, no sign-up. The classifier code is open source under the MIT license.\n\n## Links\n\n- Dashboard: <https://x402.ratingplay.cc/>\n- Source code: <https://github.com/cipherhouse-hq/x402-traffic-classifier>\n"
+updated_at: "2026-12-17 09:30"
